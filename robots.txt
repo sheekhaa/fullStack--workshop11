@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://localhost/workshop11/sitemap.xml
